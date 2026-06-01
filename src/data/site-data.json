@@ -1,0 +1,112 @@
+{
+  "business": {
+    "name": "Clinica Veterinaria Aitana",
+    "tagline": "Cuidando con amor y profesionalidad a tu mascota.",
+    "description": "Somos tu clínica veterinaria de confianza en Elche, dedicada al cuidado integral de la salud de tus mascotas. Nuestro equipo de profesionales ofrece un trato cercano y la tecnología más avanzada para garantizar su bienestar.",
+    "phone": "+34 965 44 94 21",
+    "address": "Carrer la Torre, 27, 03204 Elx, Alicante, España",
+    "email": "info@clinicaveterinariaaitana.es",
+    "rating": 4.6,
+    "reviewCount": 99,
+    "hours": [
+      "Monday: 9:30 AM – 1:30 PM, 5:00 – 8:00 PM",
+      "Tuesday: 9:30 AM – 1:30 PM, 5:00 – 8:00 PM",
+      "Wednesday: 9:30 AM – 1:30 PM, 5:00 – 8:00 PM",
+      "Thursday: 9:30 AM – 1:30 PM, 5:00 – 8:00 PM",
+      "Friday: 9:30 AM – 1:30 PM, 5:00 – 8:00 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "theme": {
+    "primary": "#4A90E2",
+    "secondary": "#2A3D45",
+    "accent": "#6BCB77",
+    "mode": "dark"
+  },
+  "hero": {
+    "headline": "La salud de tu mascota en las mejores manos.",
+    "subheadline": "Ofrecemos medicina veterinaria avanzada con un trato cercano y personalizado para el bienestar de tu compañero fiel en Elche.",
+    "cta1": {
+      "text": "Pedir Cita",
+      "href": "#contact"
+    },
+    "cta2": {
+      "text": "Ver Servicios",
+      "href": "#services"
+    },
+    "imageUrl": "https://places.googleapis.com/v1/places/ChIJZ1_W7--2Yw0RnReWzdYZArc/photos/Ab43m-u3IYc5n27Avqqurm9b_ma4SKM9_bqrbKVSTDIzb3xZtFO27Ux1qHybj4p6kO7xo7O-p27ValBOBtd8tgPXIuTPZlzWASCNWTKSF4umMt9wriXBuPCAhYYHkIY1BlrBKFs2fDY53QIEaJ-ZJlMYTkEtL2QbK6zf6p_jLCMCUsOzcL3Kvg64LvC8vFykImIfK2-dI-nxCbZcicwTM_43O_pY8kq7rKLX_OBYpv9s7fXwIoMO5uxoI46eDhaK0G7L1RdwtB2BgfyfAwAFMA7RRwT2Odul1HYCFI40gh__IJ1RUA/media?maxWidthPx=1200&key=AIzaSyAVvBWUrtTMnut45RFBuVKNz61wSg1Ebd8"
+  },
+  "services": [
+    {
+      "icon": "🩺",
+      "title": "Medicina Preventiva y General",
+      "description": "Realizamos revisiones completas y diagnósticos precisos para mantener la salud de tu mascota. La prevención es nuestra prioridad."
+    },
+    {
+      "icon": "💉",
+      "title": "Vacunación y Desparasitación",
+      "description": "Protege a tu compañero con nuestros planes personalizados de vacunación y desparasitación según su edad, especie y estilo de vida."
+    },
+    {
+      "icon": "⚕️",
+      "title": "Cirugía y Hospitalización",
+      "description": "Contamos con un quirófano equipado para realizar intervenciones seguras, desde cirugías rutinarias hasta procedimientos complejos."
+    },
+    {
+      "icon": "🔬",
+      "title": "Diagnóstico por Imagen",
+      "description": "Disponemos de equipos de radiología y ecografía para obtener diagnósticos rápidos y fiables que nos permitan actuar con celeridad."
+    }
+  ],
+  "about": {
+    "title": "Nuestra Pasión: Cuidar de Ellos",
+    "text": "En Clínica Veterinaria Aitana, llevamos años dedicados a nuestra verdadera vocación: el cuidado de los animales. Nacimos en Elche con el firme propósito de ser más que una clínica; un espacio de confianza para las familias y sus mascotas, donde cada paciente es tratado con el cariño y el respeto que merece.\n\nNuestro equipo está formado por veterinarios apasionados y en constante formación, comprometidos con la excelencia médica. Combinamos la experiencia con la tecnología más avanzada para ofrecer soluciones efectivas y un trato cercano. Nos enorgullece nuestra calificación de 4.6 estrellas, un reflejo del vínculo que creamos con nuestros clientes y sus fieles compañeros.",
+    "imageUrl": "https://places.googleapis.com/v1/places/ChIJZ1_W7--2Yw0RnReWzdYZArc/photos/Ab43m-tuwiAsiKatGKlG2SDJuYIz5S8m-sKHI5HU3MGo0T0txu9FhV1CP84JVvbjKd2imPAQ6ZX1QRj3CNIymU3Ur7jdNHdrrpH_J9ON_GDgwlsVUXF4ln_fWFOkfBjrFLUvQMWUQ3DjtFRh3oUb4iKFANanRqnJPISuTgUwQy8iK5Z1f7P3tYtMMwOyC2lGxF95tquxK5yFjwy3oxCrI1HALV78KK4MAa98DTy1F1viSrX0N5UK6SoM0m9PiAHPRUhhgGgjJ5CR2F8CrFJHxM0Y_cuReaiXNEZjdFM1EFhmbm_fLw/media?maxWidthPx=1200&key=AIzaSyAVvBWUrtTMnut45RFBuVKNz61wSg1Ebd8"
+  },
+  "gallery": [
+    {
+      "url": "https://places.googleapis.com/v1/places/ChIJZ1_W7--2Yw0RnReWzdYZArc/photos/Ab43m-tCQxbus7RktF-LTTPgo31Yi3G1TEddKmVUH6xKUy65-iRJiW9BDNNKBEMeFpew9ulIEwXQRSRYRMwXcin60B06fNBAVG2ZeuRojoazoVhDaivg4KEv8bU1WoHaeKhJvFciJcCavzuVRpqdOALy9yJXwz3iCEZ0TTBDHtuZwz9YZGTgbVYw7obq-LQzn30RLTWbn3mczeSKC_8etiYADWIOVGcM-s7bOyVK3MDnrzF3E-0g15Orx5Z599trbu5e_IQ5DnLKRtagB20zm3lO7lgaUB3cJil31Uv9K7frHDpyc0vkb_j8BX5BL8zwXgJ2yQD_M3VmCTyPHXgFylLTnvk2qkuoC6bnm9LyoI_aBMxYVPRSm0BXs4pTvgAcO2VGahtFhZd9apPex2I7sCBIKMnjfI9SqjYZ_bXnLRBa2LijqdWaEvhdeKR2WcMalOzd/media?maxWidthPx=1200&key=AIzaSyAVvBWUrtTMnut45RFBuVKNz61wSg1Ebd8",
+      "alt": "Sala de consulta equipada y luminosa en la clínica"
+    },
+    {
+      "url": "https://places.googleapis.com/v1/places/ChIJZ1_W7--2Yw0RnReWzdYZArc/photos/Ab43m-ttGBtpppechQkCHbys9qzv5SEO3BpF-b5-rpUSOrOLaBnIPiZYS5XZQhktBdInSTtuEdo0mdtnv3IkMf30-8-t_1DbgixBJdrQNtePidT-WseYlOUF2CFyO2yszXDpE0p1VGUzOvzrruYL7i3CA_VBDaetZ7A617QXo-GNoKgCb7-qq29xiQhh-Z9ulnoHyVI32QeBsdNG7CauIjAgwWd0iWDLKdCjcrU2-yXe1zBhf4MZfP3QhXGSMoYES4sw0wWJNDELkvlZOY7YyB_2VjUeEMq3LfACQxKvcLJLDDGnQg/media?maxWidthPx=1200&key=AIzaSyAVvBWUrtTMnut45RFBuVKNz61wSg1Ebd8",
+      "alt": "Equipo de diagnóstico moderno en la Clínica Veterinaria Aitana"
+    },
+    {
+      "url": "https://places.googleapis.com/v1/places/ChIJZ1_W7--2Yw0RnReWzdYZArc/photos/Ab43m-tslBBYJh1vntoDPMD7Tk7anpkS-ZwhQIN-YFLu4wPQq_CfV4BmkySXK557wDDlFrcYcqm7doFn9XjDks8Hq_qXaHzrwsOUmAuuPGdasdMs4Tr3F7m1EGPAoSanLcdJaWiFV6zZ4rEcYjV0iFZjToZ_rBvd7bSCsQucfhGxk2jXjmE_Cj6J1ob6y2ZD-RqhIwgdo-nUA89-3XupCjwIttkHw_H7-GxOGgDdoAHFLkJxw2TcxwxBZNeRPcxa_GTwmtTyAajjKVQ5Uh24DkqMUyV-Nk5Pg1EJ9rr2EqxJCN0LkQ/media?maxWidthPx=1200&key=AIzaSyAVvBWUrtTMnut45RFBuVKNz61wSg1Ebd8",
+      "alt": "Detalle del interior y mostrador de la clínica"
+    },
+    {
+      "url": "https://places.googleapis.com/v1/places/ChIJZ1_W7--2Yw0RnReWzdYZArc/photos/Ab43m-sbe5szKLgz_5wlRJ3m9YqWe03NlSC9mk_xMiKmbM5MaOQBe2bJRIKhaRWgRwMaO5Pz2ZmjkZ_9VHN0Y8nT0u7pdPMHOrNKZN3qKrnAn6MyXKA3N-Blouda1IYstvWia1QV0kVVCKxtIRan2PTiCIfOx_ZP5AfuLech3bocuLVPxq3s7rIGx6NyvbRA_fqCQds2ZBVoCUqyTFLLYhUvETmixby3u23eZAttrrEYUp9rLMKTh3Tpt4OpPCUuTrbhdtm1n4rR9asXG86yk0aaXpa5W1sbbGyUzJea66cFZObMSQ/media?maxWidthPx=1200&key=AIzaSyAVvBWUrtTMnut45RFBuVKNz61wSg1Ebd8",
+      "alt": "Pasillo de las instalaciones modernas y limpias"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Laura García",
+      "stars": 5,
+      "text": "Trato inmejorable tanto para mi perro como para mí. Son grandes profesionales y se nota que aman a los animales."
+    },
+    {
+      "name": "Javier Moreno",
+      "stars": 5,
+      "text": "Siempre resuelven todas mis dudas con paciencia y claridad. Confianza total en todo el equipo de la clínica Aitana."
+    },
+    {
+      "name": "Isabel Sánchez",
+      "stars": 4,
+      "text": "Llevo años trayendo a mis gatos y estoy muy contenta. A veces hay que esperar un poco, pero la atención profesional merece la pena."
+    }
+  ],
+  "contact": {
+    "title": "Tu mascota merece la mejor atención. ¡Contáctanos!",
+    "subtitle": "Pide tu cita hoy mismo por teléfono o ven a visitarnos. Estamos aquí para ayudarte a cuidar de tu mejor amigo.",
+    "whatsappNumber": "+34 965 44 94 21",
+    "showMap": true,
+    "mapQuery": "Clinica Veterinaria Aitana Carrer la Torre, 27, 03204 Elx, Alicante, España"
+  },
+  "footer": {
+    "copyright": "© 2026 Clinica Veterinaria Aitana"
+  }
+}
